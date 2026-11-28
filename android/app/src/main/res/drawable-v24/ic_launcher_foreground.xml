@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="22"
+        android:translateY="22">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M32,8 A24,24 0 1,0 32,56 A24,24 0 1,0 32,8 Z" />
+        <path
+            android:fillColor="#521C8E"
+            android:pathData="M18.25,23 L18.25,23 A1.25,1.25 0 0,1 19.5,24.25 L19.5,27.75 A1.25,1.25 0 0,1 18.25,29 L18.25,29 A1.25,1.25 0 0,1 17,27.75 L17,24.25 A1.25,1.25 0 0,1 18.25,23 Z" />
+        <path
+            android:fillColor="#521C8E"
+            android:pathData="M45.75,23 L45.75,23 A1.25,1.25 0 0,1 47,24.25 L47,27.75 A1.25,1.25 0 0,1 45.75,29 L45.75,29 A1.25,1.25 0 0,1 44.5,27.75 L44.5,24.25 A1.25,1.25 0 0,1 45.75,23 Z" />
+        <path
+            android:fillColor="#521C8E"
+            android:pathData="M25,17 H39 A5,5 0 0,1 44,22 V37 A5,5 0 0,1 39,42 H25 A5,5 0 0,1 20,37 V22 A5,5 0 0,1 25,17 Z" />
+        <path
+            android:fillColor="#521C8E"
+            android:pathData="M24,42 H26 A1,1 0 0,1 27,43 V45 A1,1 0 0,1 26,46 H24 A1,1 0 0,1 23,45 V43 A1,1 0 0,1 24,42 Z" />
+        <path
+            android:fillColor="#521C8E"
+            android:pathData="M38,42 H40 A1,1 0 0,1 41,43 V45 A1,1 0 0,1 40,46 H38 A1,1 0 0,1 37,45 V43 A1,1 0 0,1 38,42 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M25,21 H39 A2,2 0 0,1 41,23 V29 A2,2 0 0,1 39,31 H25 A2,2 0 0,1 23,29 V23 A2,2 0 0,1 25,21 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M25,34.5 A2,2 0 1,0 25,38.5 A2,2 0 1,0 25,34.5 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M39,34.5 A2,2 0 1,0 39,38.5 A2,2 0 1,0 39,34.5 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M30,35.5 H34 A1,1 0 0,1 35,36.5 A1,1 0 0,1 34,37.5 H30 A1,1 0 0,1 29,36.5 A1,1 0 0,1 30,35.5 Z" />
+    </group>
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "Where Is My Bus - BSRTC",
+  "description": "Track before you travel. Live bus tracking, QR ticketing, Pink Bus service, and digital e-Pass for Bihar State Road Transport Corporation (BSRTC).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
